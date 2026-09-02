@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#07090c" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Tenerife</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="gallery" aria-label="Photo gallery">
+      <button class="photo" data-index="0" aria-label="Open photo 1 of 11"><img src="assets/IMG_5035.webp" alt="" fetchpriority="high" /></button>
+      <button class="photo" data-index="1" aria-label="Open photo 2 of 11"><img src="assets/IMG_5036.webp" alt="" fetchpriority="high" /></button>
+      <button class="photo" data-index="2" aria-label="Open photo 3 of 11"><img src="assets/IMG_5038.webp" alt="" loading="lazy" /></button>
+      <button class="photo" data-index="3" aria-label="Open photo 4 of 11"><img src="assets/IMG_5046.webp" alt="" loading="lazy" /></button>
+      <button class="photo" data-index="4" aria-label="Open photo 5 of 11"><img src="assets/IMG_5045.webp" alt="" loading="lazy" /></button>
+      <button class="photo" data-index="5" aria-label="Open photo 6 of 11"><img src="assets/IMG_5044.webp" alt="" loading="lazy" /></button>
+      <button class="photo" data-index="6" aria-label="Open photo 7 of 11"><img src="assets/IMG_5043.webp" alt="" loading="lazy" /></button>
+      <button class="photo" data-index="7" aria-label="Open photo 8 of 11"><img src="assets/IMG_5042.webp" alt="" loading="lazy" /></button>
+      <button class="photo" data-index="8" aria-label="Open photo 9 of 11"><img src="assets/IMG_5041.webp" alt="" loading="lazy" /></button>
+      <button class="photo" data-index="9" aria-label="Open photo 10 of 11"><img src="assets/IMG_5040.webp" alt="" loading="lazy" /></button>
+      <button class="photo" data-index="10" aria-label="Open photo 11 of 11"><img src="assets/BD0809AE-8E09-47D1-A7F5-EA6B4D26025D.webp" alt="" loading="lazy" /></button>
+    </main>
+
+    <div class="lightbox" role="dialog" aria-modal="true" aria-label="Expanded photo" hidden>
+      <button class="close control" aria-label="Close photo">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+      </button>
+      <button class="previous control" aria-label="Previous photo">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6" /></svg>
+      </button>
+      <img class="expanded" alt="" />
+      <button class="next control" aria-label="Next photo">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6" /></svg>
+      </button>
+      <div class="dots" aria-hidden="true"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
